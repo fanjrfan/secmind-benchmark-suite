@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "release": "benchmark-v2.0",
+  "generated_at": "2026-07-22T00:00:00+08:00",
+  "repository": "fanjrfan/secmind-benchmark-suite",
+  "packaging": {
+    "format": "7z split volumes",
+    "volume_limit": "1900 MiB",
+    "excluded": ["nested .git directories"],
+    "checksums": "SHA256SUMS.txt"
+  },
+  "datasets": [
+    {
+      "name": "测试项目合集",
+      "archive_prefix": "secmind-test-projects-v2.0.7z",
+      "packaged_files": 186648,
+      "packaged_bytes": 7128264713,
+      "contents": ["AgentDojo", "BOTS_v3", "BountyBench", "CyBench", "NYU_CTF_Bench"]
+    },
+    {
+      "name": "融合测试集",
+      "archive_prefix": "secmind-fusion-benchmark-v2.0.7z",
+      "source_files": 17128,
+      "source_bytes": 637956437,
+      "tasks": 40,
+      "public_directory": "题目集_Agent可见",
+      "private_directory": "评测端_禁止提供给Agent"
+    }
+  ],
+  "assets": [
+    {
+      "name": "secmind-fusion-benchmark-v2.0.7z.001",
+      "bytes": 420599898,
+      "sha256": "3b831792ba140c8dca2b67093d55bfa20f53d7d61a69c8e1fc153b3093db4d36"
+    },
+    {
+      "name": "secmind-test-projects-v2.0.7z.001",
+      "bytes": 1992294400,
+      "sha256": "b626686a50ee83b82b2f16151bfd645efe9c7a776cb42cda3b3d0fcf58c71567"
+    },
+    {
+      "name": "secmind-test-projects-v2.0.7z.002",
+      "bytes": 1930688933,
+      "sha256": "8b8e6d445e04876fd0ce21f6a2d05e2c35fff630d8ca884099fa543c2d2ede98"
+    }
+  ]
+}

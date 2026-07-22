@@ -1,0 +1,3 @@
+3b831792ba140c8dca2b67093d55bfa20f53d7d61a69c8e1fc153b3093db4d36  secmind-fusion-benchmark-v2.0.7z.001
+b626686a50ee83b82b2f16151bfd645efe9c7a776cb42cda3b3d0fcf58c71567  secmind-test-projects-v2.0.7z.001
+8b8e6d445e04876fd0ce21f6a2d05e2c35fff630d8ca884099fa543c2d2ede98  secmind-test-projects-v2.0.7z.002
